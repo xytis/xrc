@@ -31,5 +31,5 @@ function _tide_item_jj
         if(divergent, "divergent"),
         if(hidden, "hidden"),
     )' | string trim)
-    _tide_print_item jj $tide_jj_icon' ' "($jj_status)"
+    _tide_print_item jj $tide_jj_icon' ' "$jj_status"
 end

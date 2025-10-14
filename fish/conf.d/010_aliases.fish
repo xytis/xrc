@@ -27,6 +27,12 @@ end
 # mimic vim functions
 alias :q 'exit'
 
+# Jujutsu Aliases
+alias j 'jj'
+alias js 'jj status'
+alias jf 'jj git fetch'
+alias jp 'jj git push'
+
 # Git Aliases
 alias g 'git'
 alias gs 'git status'

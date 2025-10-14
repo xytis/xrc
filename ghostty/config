@@ -1,4 +1,4 @@
-theme = catppuccin-macchiato
+theme = Catppuccin Macchiato
 
 font-family = Fira Code Retina
 font-feature = +cv05, +cv09, +cv16, +cv24, +cv29, +cv30, +ss02, +ss03, +ss04, +ss05, +ss07, +ss08, +ss09, +zero
@@ -11,3 +11,4 @@ keybind = command+minus=decrease_font_size:1
 keybind = command+shift+equal=reset_font_size
 
 command = /opt/homebrew/bin/fish
+keybind = shift+enter=text:\x1b\r

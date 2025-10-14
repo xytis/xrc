@@ -83,6 +83,12 @@ if [ $? -ne 0 ]; then
   brew install git-delta || exit 1
 fi
 
+which jj 2>&1 >/dev/null
+if [ $? -ne 0 ]; then
+  echo "jj not found, installing via brew"
+  brew install jj || exit 1
+fi
+
 if [ ! -d ~/.config ]; then
   mkdir ~/.config
 fi
@@ -95,6 +101,11 @@ fi
 if [ ! -d ~/.config/git ]; then
   echo "Linking git config"
   ln -sv $XRCDIR/git ~/.config
+fi
+
+if [ ! -d ~/.config/jj ]; then
+  echo "Linking jj config"
+  ln -sv $XRCDIR/jj ~/.config
 fi
 
 if [ ! -d ~/.config/karabiner ]; then

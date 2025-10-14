@@ -73,3 +73,8 @@ __pycache__/
 # Local kubernetes
 # ----------------------------------------------------------------------------------------------
 .kubeconfig
+
+**/.claude/settings.local.json
+
+# Jujutsu stuff
+.jj/

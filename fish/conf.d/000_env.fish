@@ -10,6 +10,8 @@ if status is-interactive
     zoxide init fish | source
     abbr --add xrc vim ~/.xrc
 
+    set -gx EDITOR nvim
+
     function fish_greeting
     end
 end

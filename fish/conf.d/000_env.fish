@@ -2,7 +2,7 @@
 /opt/homebrew/bin/brew shellenv | source
 
 # Plug mise
-mise activate fish | source
+# mise activate fish | source
 
 fish_add_path ~/.bin
 

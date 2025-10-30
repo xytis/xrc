@@ -10,6 +10,8 @@ vim.cmd.colorscheme "catppuccin-macchiato"
 
 local set = vim.opt
 
+set.shell = "/usr/bin/env fish"
+
 set.shiftwidth = 2
 set.tabstop = 2
 set.expandtab = true

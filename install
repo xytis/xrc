@@ -77,6 +77,12 @@ if [ $? -ne 0 ]; then
   brew install ripgrep || exit 1
 fi
 
+which fd 2>&1 >/dev/null
+if [ $? -ne 0 ]; then
+  echo "fd not found, installing via brew"
+  brew install fd || exit 1
+fi
+
 which delta 2>&1 >/dev/null
 if [ $? -ne 0 ]; then
   echo "git-delta not found, installing via brew"

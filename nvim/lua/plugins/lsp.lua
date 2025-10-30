@@ -19,12 +19,20 @@ return {
       })
 
       vim.lsp.config('purescriptls', {
-        root_markers = { 'bower.json', 'flake.nix', 'psc-package.json', 'shell.nix', 'spago.dhall', 'spago.yaml', '.git' },
+        root_markers = { 'bower.json', 'flake.nix', 'psc-package.json', 'shell.nix', 'spago.dhall', 'spago.yaml' },
         settings = {
           purescript = {
             formatter = 'purs-tidy',
           },
         },
+      })
+
+      vim.lsp.config('zls', {
+        cmd = { "zls" },
+        filetypes = { "zig", "zir" },
+        name = "zls",
+        root_markers = { "zls.json", "build.zig", ".git" },
+        workspace_required = false
       })
 
       vim.lsp.enable({
@@ -33,6 +41,7 @@ return {
         'purescriptls',
         'lua_ls',
         'terraformls',
+        'zls',
       })
     end
   },
@@ -48,23 +57,6 @@ return {
         end,
       })
     end
-  },
-  {
-    'https://git.sr.ht/~whynothugo/lsp_lines.nvim',
-    config = function()
-      require('lsp_lines').setup()
-      vim.diagnostic.config({
-        virtual_text = false,
-        virtual_lines = true
-      })
-
-      vim.keymap.set(
-        'n',
-        '<Leader>l',
-        require('lsp_lines').toggle,
-        { desc = 'Toggle lsp_lines' }
-      )
-    end,
   },
   {
     'rachartier/tiny-code-action.nvim',
@@ -109,5 +101,12 @@ return {
         { noremap = true, silent = true, desc = 'Code Actions' }
       )
     end,
+  },
+  {
+    'jmbuhr/otter.nvim',
+    dependencies = {
+      'nvim-treesitter/nvim-treesitter',
+    },
+    opts = {},
   }
 }

@@ -1,4 +1,7 @@
 return {
+  --[[
+  -- This plugin consumes the f F t T motions.
+  --]]
   {
     'folke/flash.nvim',
     event = 'VeryLazy',

@@ -142,13 +142,15 @@
   excludesfile = ~/.config/git/ignore
   autocrlf = false
   editor = nvim
-  pager = delta
   compression = 9
   preloadindex = true
 [advice]
   statusHints = false
   pushNonFastForward = false
   addEmptyPathspec = false
+[difftool "difftastic"]
+    # See `man git-difftool` for a description of MERGED, LOCAL and REMOTE.
+    cmd = difft "$MERGED" "$LOCAL" "abcdef1" "100644" "$REMOTE" "abcdef2" "100644"
 [diff]
   # Git diff will use (i)ndex, (w)ork tree, (c)ommit and (o)bject
   # instead of a/b/c/d as prefixes for patches
@@ -156,6 +158,9 @@
   algorithm = patience
   submodule = log
   colorMoved = default
+  external = difft
+[pager]
+  difftool = true
 [delta]
   navigate = true  # use n and N to move between diff sections
 [rerere]

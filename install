@@ -83,10 +83,10 @@ if [ $? -ne 0 ]; then
   brew install fd || exit 1
 fi
 
-which delta 2>&1 >/dev/null
+which difft 2>&1 >/dev/null
 if [ $? -ne 0 ]; then
-  echo "git-delta not found, installing via brew"
-  brew install git-delta || exit 1
+  echo "difftastic not found, installing via brew"
+  brew install difftastic || exit 1
 fi
 
 which jj 2>&1 >/dev/null

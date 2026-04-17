@@ -4,6 +4,13 @@
 vim.g.mapleader = " "
 vim.g.maplocalleader = "\\"
 
+vim.filetype.add({
+  extension = {
+    sky  = 'sky',
+    skyi = 'sky',
+  },
+})
+
 require("config.lazy")
 
 vim.cmd.colorscheme "catppuccin-macchiato"

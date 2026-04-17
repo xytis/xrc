@@ -12,6 +12,8 @@ if status is-interactive
 
     set -gx EDITOR nvim
 
+    set -gx HOMEBREW_REQUIRE_TAP_TRUST 1
+
     function fish_greeting
     end
 end

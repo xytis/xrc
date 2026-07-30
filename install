@@ -29,6 +29,12 @@ if [ $? -ne 0 ]; then
   brew install neovim || exit 1
 fi
 
+which hx 2>&1 >/dev/null
+if [ $? -ne 0 ]; then
+  echo "helix not found, installing via brew"
+  brew install helix || exit 1
+fi
+
 which zoxide 2>&1 >/dev/null
 if [ $? -ne 0 ]; then
   echo "zoxide not found, installing via brew"
@@ -108,6 +114,11 @@ fi
 if [ ! -d ~/.config/nvim ]; then
   echo "Linking nvim config"
   ln -sv $XRCDIR/nvim ~/.config
+fi
+
+if [ ! -d ~/.config/helix ]; then
+  echo "Linking helix config"
+  ln -sv $XRCDIR/helix ~/.config
 fi
 
 if [ ! -d ~/.config/git ]; then

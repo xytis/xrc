@@ -89,6 +89,12 @@ if [ $? -ne 0 ]; then
   brew install difftastic || exit 1
 fi
 
+which hunk 2>&1 >/dev/null
+if [ $? -ne 0 ]; then
+  echo "hunk not found, installing via brew"
+  brew install hunk || exit 1
+fi
+
 which jj 2>&1 >/dev/null
 if [ $? -ne 0 ]; then
   echo "jj not found, installing via brew"
@@ -112,6 +118,11 @@ fi
 if [ ! -d ~/.config/jj ]; then
   echo "Linking jj config"
   ln -sv $XRCDIR/jj ~/.config
+fi
+
+if [ ! -d ~/.config/hunk ]; then
+  echo "Linking hunk config"
+  ln -sv $XRCDIR/hunk ~/.config
 fi
 
 if [ ! -d ~/.config/karabiner ]; then

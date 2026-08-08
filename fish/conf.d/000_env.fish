@@ -1,13 +1,12 @@
-# Plug brew
-/opt/homebrew/bin/brew shellenv | source
-
 # Plug mise
-# mise activate fish | source
+mise activate fish | source
 
 fish_add_path ~/.bin
 
 if status is-interactive
     zoxide init fish | source
+    devenv hook fish | source
+
     abbr --add xrc vim ~/.xrc
 
     set -gx EDITOR nvim

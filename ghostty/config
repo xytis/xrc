@@ -10,5 +10,6 @@ keybind = command+equal=increase_font_size:1
 keybind = command+minus=decrease_font_size:1
 keybind = command+shift+equal=reset_font_size
 
-command = /opt/homebrew/bin/fish
+#command = /opt/homebrew/bin/fish
+command = /run/current-system/sw/bin/fish
 keybind = shift+enter=text:\x1b\r

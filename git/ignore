@@ -51,6 +51,11 @@ Session.vim
 .idea/
 .vscode/
 .codeboarding/
+.helix/
+.junie/
+.delta/
+.devenv/
+.zed/
 
 # Ansible
 # ----------------------------------------------------------------------------------------------
@@ -80,4 +85,3 @@ __pycache__/
 # Jujutsu stuff
 .jj/
 
-.junie/

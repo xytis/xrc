@@ -30,7 +30,7 @@ alias :q 'exit'
 # Jujutsu Aliases
 alias j 'jj'
 alias js 'jj status'
-alias jl 'jj log'
+alias jl 'jj log --no-pager'
 alias jf 'jj git fetch'
 alias jp 'jj git push'
 

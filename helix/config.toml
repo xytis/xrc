@@ -1,4 +1,9 @@
 theme = "catppuccin_macchiato"
 
+[editor.lsp]
+display-inlay-hints = true
+auto-signature-help = true
+display-signature-help-docs = true
+
 [editor.auto-save]
 focus-lost = true

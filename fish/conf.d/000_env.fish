@@ -1,10 +1,9 @@
-# Plug mise
-mise activate fish | source
-
 fish_add_path ~/.bin
 
 if status is-interactive
     zoxide init fish | source
+    # Plug mise
+    mise activate fish | source
     devenv hook fish | source
 
     abbr --add xrc vim ~/.xrc

@@ -17,7 +17,7 @@
   nixpkgs.config.allowUnfree = true;
   nixpkgs.hostPlatform = "aarch64-darwin";
 
-  # 2. System-wide CLI packages
+  # System-wide CLI packages
   environment.systemPackages = with pkgs; [
     zsh
     fish
@@ -50,13 +50,14 @@
   # Enable Touch ID for sudo
   #security.pam.services.sudo_local.touchIdAuth = true;
 
-  # 5. Primary macOS User
+  # Primary macOS User
   users.users.xytis = {
     name = "xytis";
     home = "/Users/xytis";
+    shell = pkgs.fish;
   };
 
-  # 6. Wire up Home Manager inside nix-darwin
+  # Wire up Home Manager inside nix-darwin
   home-manager = {
     useGlobalPkgs = true;
     useUserPackages = true;
